@@ -1,0 +1,20 @@
+current directory: /Users/monicaparra/monicarachelparra.com/vendor/bundle/ruby/3.3.0/gems/erb-6.0.7/ext/erb/escape
+/opt/homebrew/opt/ruby@3.3/bin/ruby extconf.rb
+checking for rb_ext_ractor_safe() in ruby.h... yes
+creating Makefile
+
+current directory: /Users/monicaparra/monicarachelparra.com/vendor/bundle/ruby/3.3.0/gems/erb-6.0.7/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20261207-10864-yb6xr3 sitelibdir\=./.gem.20261207-10864-yb6xr3 clean
+
+current directory: /Users/monicaparra/monicarachelparra.com/vendor/bundle/ruby/3.3.0/gems/erb-6.0.7/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20261207-10864-yb6xr3 sitelibdir\=./.gem.20261207-10864-yb6xr3
+compiling escape.c
+linking shared-object erb/escape.bundle
+ld: warning: dylib (/opt/homebrew/Cellar/ruby@3.3/3.3.9/lib/libruby.3.3.dylib) was built for newer macOS version (14.0) than being linked (13.3)
+
+current directory: /Users/monicaparra/monicarachelparra.com/vendor/bundle/ruby/3.3.0/gems/erb-6.0.7/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20261207-10864-yb6xr3 sitelibdir\=./.gem.20261207-10864-yb6xr3 install
+/usr/bin/install -c -m 0755 escape.bundle ./.gem.20261207-10864-yb6xr3/erb
+
+current directory: /Users/monicaparra/monicarachelparra.com/vendor/bundle/ruby/3.3.0/gems/erb-6.0.7/ext/erb/escape
+make DESTDIR\= sitearchdir\=./.gem.20261207-10864-yb6xr3 sitelibdir\=./.gem.20261207-10864-yb6xr3 clean
