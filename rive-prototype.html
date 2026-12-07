@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <script src="https://unpkg.com/@rive-app/canvas@2.31.5/rive.js"></script>
+</head>
+<body>
+  <input id="cardColor" name="name"/>
+
+<canvas id="rive-canvas" width="440" height="743"></canvas>
+<script>
+  window.addEventListener('load', () => {
+    // Check if the canvas element exists on the page
+    const canvasElement = document.getElementById("rive-canvas");
+    if (!canvasElement) {
+        return;
+    }
+
+    const r = new rive.Rive({
+        src: "/assets/spend_challenge_final.riv", 
+        canvas: canvasElement,
+        autoplay: true,
+        stateMachines: "AnimateCard"
+        // onLoad: () => { 
+          
+        // }
+    });
+
+    riveController.findInput<double>(AnimateCard, cardVariant)?.value = 1; 
+});
+</script>
+</body>
+</html>

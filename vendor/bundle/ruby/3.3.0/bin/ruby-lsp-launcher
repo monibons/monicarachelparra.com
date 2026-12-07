@@ -21,9 +21,8 @@ if str
   end
 end
 
-if Gem.respond_to?(:activate_bin_path)
-load Gem.activate_bin_path('ruby-lsp', 'ruby-lsp-launcher', version)
+if Gem.respond_to?(:activate_and_load_bin_path)
+  Gem.activate_and_load_bin_path('ruby-lsp', 'ruby-lsp-launcher', version)
 else
-gem "ruby-lsp", version
-load Gem.bin_path("ruby-lsp", "ruby-lsp-launcher", version)
+  load Gem.activate_bin_path('ruby-lsp', 'ruby-lsp-launcher', version)
 end
