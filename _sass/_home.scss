@@ -202,6 +202,7 @@ body,
 
       video {
         max-width: 1200px;
+        margin-top:40px;
 
         @media (max-width: 500px) {
           max-width: 360px;
