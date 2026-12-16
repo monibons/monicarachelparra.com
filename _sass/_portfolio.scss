@@ -4,13 +4,22 @@
   padding: 20px 20px 80px 20px;
   text-align: center;
   background: #180E2E;
+  text-align: left;
+  font-family: 'Inter', sans-serif;
+
+
+  &-container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
 
   &-header {
     padding: 60px 0 40px 0;
+    text-align: left;
 
     .store-logos {
       display: flex;
-      justify-content: center;
+      justify-content: left;
 
       img {
         width: 140px;
@@ -24,14 +33,9 @@
 
     }
 
-    h2 {
-      color: $mp-mango;
-      font-size: 11px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      font-weight: 700;
-      padding: 0;
-      margin: 0;
+    h1 {
+      font-size: 40px;
+      margin-top: 8px;
     }
     
     small {
@@ -42,29 +46,41 @@
     }
   }
 
+  h2 {
+    font-size: 32px;
+    font-weight: 300;
+    max-width: 640px;
+  }
+
+  h4 {
+    color: $mp-mango;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 700;
+    padding: 0;
+    margin: 0 0 12px 0;
+  }
+
   p {
-    color: white;
-    font-size: 21px;
-    padding: 40px 0 20px 0;
+    color: #B9BEFF;
+    font-size: 24px;
+    padding: 12px 0 20px 0;
     line-height: 30px;
-    font-weight: 400;
-
-    &.highlight {
-      color: $mp-mango;
-    }
-  }
-
-  h2, p {
+    font-weight: 300;
     max-width: 900px;
-    margin: 0 auto;
+    margin: 0;
   }
 
 
-  img {
+  img,
+  video {
     max-width: 1200px;
     width: 100%;
+    height: auto;
     margin-bottom: 40px;
     padding-top: 20px;
+    display: block;
   }
 
   img + h3 {
@@ -74,15 +90,16 @@
   }
 
   .no-wrap {
-    max-width: 1600px;
-    text-align: center;
+    text-align: left;
     margin: 0 auto;
     border-top: 1px solid rgba(white,.15);
     padding-top: 60px;
 
-    h2 {
-      padding-bottom: 40px;
-      font-weight: 400;
+    p {
+      font-size: 17px;
+      font-weight: 300;
+      max-width: 640px;
+      line-height: 24px;
     }
 
     .thumbnail-grid {
@@ -120,19 +137,6 @@
           padding: 0;
         }
       }
-    }
-
-    h3 {
-      color: pink;
-      text-transform: uppercase;
-      font-size: 11px;
-      letter-spacing: 2px;
-    }
-    p{
-      font-size: 17px;
-      font-weight: 300;
-      color: #DBE4FF;
-      padding: 20px;
     }
   }
 
