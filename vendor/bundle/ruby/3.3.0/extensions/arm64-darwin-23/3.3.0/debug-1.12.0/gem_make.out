@@ -1,0 +1,20 @@
+current directory: /Users/monicaparra/monicarachelparra.com/vendor/bundle/ruby/3.3.0/gems/debug-1.12.0/ext/debug
+/opt/homebrew/opt/ruby@3.3/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/monicaparra/monicarachelparra.com/vendor/bundle/ruby/3.3.0/gems/debug-1.12.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20261216-89581-i6i9rf sitelibdir\=./.gem.20261216-89581-i6i9rf clean
+
+current directory: /Users/monicaparra/monicarachelparra.com/vendor/bundle/ruby/3.3.0/gems/debug-1.12.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20261216-89581-i6i9rf sitelibdir\=./.gem.20261216-89581-i6i9rf
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.bundle
+ld: warning: dylib (/opt/homebrew/Cellar/ruby@3.3/3.3.9/lib/libruby.3.3.dylib) was built for newer macOS version (14.0) than being linked (13.3)
+
+current directory: /Users/monicaparra/monicarachelparra.com/vendor/bundle/ruby/3.3.0/gems/debug-1.12.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20261216-89581-i6i9rf sitelibdir\=./.gem.20261216-89581-i6i9rf install
+/usr/bin/install -c -m 0755 debug.bundle ./.gem.20261216-89581-i6i9rf/debug
+
+current directory: /Users/monicaparra/monicarachelparra.com/vendor/bundle/ruby/3.3.0/gems/debug-1.12.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20261216-89581-i6i9rf sitelibdir\=./.gem.20261216-89581-i6i9rf clean
