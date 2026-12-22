@@ -1,0 +1,113 @@
+---
+layout: portfolio
+published: true
+title: Monica Parra | Year in Privacy
+---
+<div class="portfolio">
+  <div class="portfolio-container">
+    <div class="portfolio-header">
+      <h4>Case Study</h4>
+      <h1>AI-Generated Brand Commercial</h1>
+      <p>An experiment in AI-powered filmmaking that evolved into a fully produced, 30-second brand commercial for Privacy.</p>
+      <video id="commercial-hero" controls playsinline preload="metadata" width="1920" height="1080"><source src="../../assets/video/Privacy-Commercial-Final.mp4" type="video/mp4"></video>
+    </div>
+    <div class="no-wrap">
+      <h4>01. AI Exploration</h4>
+      <h2>Finding the right starting point.</h2>
+      <p>I experimented with Runway, Midjourney, and Gemini to explore different approaches to AI-generated imagery and video. Starting with a simple narrative about a woman shopping online who hears about another data breach, I explored variations in casting, environment, lighting, and composition to establish the visual direction of the commercial.</p>
+      <img src="../../assets/images/branding/ai-video/exploration.jpg" alt="privacy.com">
+      <h4>02. Image to Video</h4>
+      <h2>Guiding video generation with a single reference image.</h2>
+      <p>Through prompt refinement and experimentation, I discovered that Gemini produced the most consistent results when working from its own generated imagery. Using a single image as a starting point allowed me to establish the character, environment, and overall aesthetic before introducing movement.</p>
+      <div class="two-column">
+        <img src="../../assets/images/branding/ai-video/gemini-generated-image.jpg">
+        <img src="../../assets/images/branding/ai-video/gemini-render.gif" >
+      </div>
+      <h4>03. Creative Direction</h4>
+      <h2>Weaving the Privacy brand thread through the story.</h2>
+      <p>I took the scramble animation I had already developed for the Privacy logo and used it as a thread throughout the story.</p>
+      <div class="two-column no-margin">
+        <video muted loop playsinline autoplay preload="metadata"><source src="../../assets/images/branding/ai-video/Simple-bump-in-audio.mp4" type="video/mp4"></video>
+        <img src="../../assets/images/branding/ai-video/text-animation-clip.gif">
+      </div>
+      <div class="two-column">
+        <img src="../../assets/images/branding/ai-video/scramble-clip-02.gif">
+        <img src="../../assets/images/branding/ai-video/scramble-clip-03.gif">
+      </div>
+      <h4>04. Post Production</h4>
+      <h2>Stitching together a compelling story 1-2 seconds at a time.</h2>
+      <p>One of my biggest discoveries was how little usable footage I needed from each generation. By selectively stitching together one to two second clips, I could edit around AI hallucinations while maintaining the pacing and emotional continuity of the story.</p>
+      <img src="../../assets/images/branding/ai-video/davinci-screenshot.png" alt="privacy.com">
+      <h4>05. Tools &amp; Cost</h4>
+      <h2>A cost breakdown of producing a 30 second commercial in-house.</h2>
+      <table class="tools-cost">
+        <thead>
+          <tr>
+            <th scope="col"><span class="tools-cost-logo-label">Logo</span></th>
+            <th scope="col">Tool</th>
+            <th scope="col">Use</th>
+            <th scope="col">Cost</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="tools-cost-logo"><img src="../../assets/images/branding/ai-video/rotato.svg" alt=""></td>
+            <th scope="row">Rotato</th>
+            <td>3D device motion</td>
+            <td>$0</td>
+          </tr>
+          <tr>
+            <td class="tools-cost-logo"><img src="../../assets/images/branding/ai-video/chatgpt.svg" alt=""></td>
+            <th scope="row">ChatGPT</th>
+            <td>Script development</td>
+            <td>$20/mo</td>
+          </tr>
+          <tr>
+            <td class="tools-cost-logo"><img src="../../assets/images/branding/ai-video/gemini.svg" alt=""></td>
+            <th scope="row">Gemini</th>
+            <td>Image and video generation</td>
+            <td>$99/mo</td>
+          </tr>
+          <tr>
+            <td class="tools-cost-logo"><img src="../../assets/images/branding/ai-video/elevenlabs.svg" alt=""></td>
+            <th scope="row">ElevenLabs</th>
+            <td>Voiceover</td>
+            <td>$22/mo</td>
+          </tr>
+          <tr>
+            <td class="tools-cost-logo"><img src="../../assets/images/branding/ai-video/premiumbeat.svg" alt=""></td>
+            <th scope="row">PremiumBeat</th>
+            <td>Music and sound effects</td>
+            <td>$64</td>
+          </tr>
+          <tr>
+            <td class="tools-cost-logo"><img src="../../assets/images/branding/ai-video/davinci-resolve.svg" alt=""></td>
+            <th scope="row">DaVinci Resolve</th>
+            <td>Editing and audio mixing</td>
+            <td>$295</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td></td>
+            <th scope="row">Total</th>
+            <td></td>
+            <td>$500</td>
+          </tr>
+        </tfoot>
+      </table>
+    </div>
+</div>
+<script>
+  (function () {
+    var video = document.getElementById("commercial-hero");
+    if (!video) return;
+    video.muted = false;
+    video.defaultMuted = false;
+    video.volume = 1;
+    video.addEventListener("play", function () {
+      video.muted = false;
+      video.volume = 1;
+    });
+  })();
+</script>
